@@ -596,6 +596,7 @@ Initially created by [Marko](https://markodenic.com) at [Web Development Resourc
 | [Preflight](https://preflight.sh)                                                | Stop embarrassing yourself in production. Scan your codebase for launch readiness before you ship.                                                                                                                   |
 | [Speaking Time Calculator](https://speakingtimecalculator.org)                   | A free online tool to estimate speaking or presentation time based on text length and speaking pace (WPM).                                                                                                           |
 | [IconKing](https://iconking.net) | Free browser-based Lottie animation viewer, color editor, and format converter. Preview .json and .lottie files, edit colors across all layers, and convert between formats. No signup required.
+| [ToolsDock](https://toolsdock.online) | 60+ free browser tools: JSON formatter, regex tester, UUID and password generators, Base64 and URL encoders, CSS clamp generator. No sign-up. |
 
 [⬆ back to top](#table-of-contents)
 
